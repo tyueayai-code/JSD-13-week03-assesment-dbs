@@ -16,5 +16,9 @@
 -- involved, and what SQL concepts you plan to use.
 -- Write in English or Thai. Do not skip this step.
 --
--- Your thinking:
+-- Your thinking:โจทย์ต้องการรู้ว่า มี ingredient(ต้องใช้ table ที่ชื่อ Ingredients)อันไหนที่มาจากฟาร์ม Freshest Farm Produce บ้างเพราะอาจขาดตลาด แต่ว่าในข้อมูลไม่มีโดยตรง จึงต้องต่อ JOIN เชื่อมตัวที่มีเหมือนกันคือ supplier_id
 --
+SELECT Ingredients.name AS Ingredient_name
+FROM Ingredients
+JOIN  Suppliers ON ingredients.supplier_id = Suppliers.supplier_id 
+WHERE suppliers.name = 'Freshest Farm Produce'

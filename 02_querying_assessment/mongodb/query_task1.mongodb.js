@@ -17,4 +17,6 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+//โจทย์ต้องการให้เราหาเมนูอาหารที่ราคาต่ำกว่า 10 ดอลลาร์ ซึงเราต้องใช้ Find() กับใช้เงื่อนไข less than ซึงโจทย์กำหนด collection มาให้แล้วคือ menu_items
+use("chrome-burger-db");
+db.menu_items.find({price : { $lt:10.00 }})   

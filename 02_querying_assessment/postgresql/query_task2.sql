@@ -16,5 +16,7 @@
 -- involved, and what SQL concepts you plan to use.
 -- Write in English or Thai. Do not skip this step.
 --
--- Your thinking:
---
+-- Your thinking:โจทย์ต้องการให้ หาชื่อเต็มของ staff เลยต้องไปหาทั้ง first name & last name เฉพาะตำแหน่ง cook เงื่อนไขตรง WHERE จึงใส่ cook
+    SELECT first_name , last_name
+    FROM Staff
+    WHERE role ='Cook';

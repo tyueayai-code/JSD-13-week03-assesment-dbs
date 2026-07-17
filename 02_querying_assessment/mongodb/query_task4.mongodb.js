@@ -17,5 +17,10 @@
 // are involved, and what MongoDB concepts you plan to use.
 // Write in English or Thai. Do not skip this step.
 //
-// Your thinking:
-//
+// Your thinking:โจทย์ต้องการรู้ total revenue ของ order ซึ่งพอไปดูใน Database พบว่ามีราคารวมหรือ total price  จึงต้องใช้สูตร ที่เกี่ยวกับการรวมผลเพื่อให้ได้ total revenue 
+
+use("chrome-burger-db");
+db.orders.aggregate([
+    {$group:
+     {_id:null,total_revenue:{ $sum:"$total_price"}
+}}])

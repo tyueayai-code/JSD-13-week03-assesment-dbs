@@ -17,5 +17,8 @@
 // are involved, and what MongoDB concepts you plan to use.
 // Write in English or Thai. Do not skip this step.
 //
-// Your thinking:
-//
+// Your thinking:โจทย์ให้ตามหาประวัติการสั่งซื้อของ Jane Doe ซึ่งต้องการเป็นวันเวลาที่สั่งเลยต้องใช้ order_date แสดงขึ้นมาเป็น 1 และอีกส่วนคือโจทย์ต้องการ total_price แสดงเป็น1 ส่วน_id ไม่มีแสดงเป็น 0 
+use("chrome-burger-db");
+db.orders.find({"staff.first_name":"Jane" ,"staff.last_name": "Doe"},
+             {order_date:1 ,total_price:1 ,_id:0}
+)

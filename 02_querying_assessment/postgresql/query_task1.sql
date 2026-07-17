@@ -16,5 +16,7 @@
 -- involved, and what SQL concepts you plan to use.
 -- Write in English or Thai. Do not skip this step.
 --
--- Your thinking:
---
+-- Your thinking:โจทย์ต้องการรู้ name กับ price ของจานที่มี เครื่องเคียงด้วย ต้องไปหา data ที่มี menu_items ตามโจทย์ แล้วใช้คำสั่งที่มี name กับ price 
+    SELECT name, price
+    FROM  MenuItems
+    WHERE category = 'Side';

@@ -18,5 +18,11 @@
 -- involved, and what SQL concepts you plan to use.
 -- Write in English or Thai. Do not skip this step.
 --
--- Your thinking:
+-- Your thinking:โจทย์ต้องการทราบว่า มี Staff ไหน รับ order มากสุด จึงต้องคิดว่าทำไงให้เรียงลำดับมากมาน้อยเพื่อให้รางวัลสตาฟได้ง่ายขึ้น ทีนี้ต้องการ full name แต่ในข้อมูลมีแยกไว้ จึงต้องเอา first name กับ last name มารวมกันด้วย นอกจากนี้ ในข้อมูลของ orders มีแต่ id ไม่มีชื่อให้ ต้องใช้ JOIN ระหว่างตัวแปรที่มีเหมือนกันทั้งสองข้อมูลคือ staff_id
 --
+SELECT first_name ||' '|| last_name AS full_name , 
+count(orders.order_id) AS order_count
+FROM Orders
+JOIN staff ON orders.staff_id = staff.staff_id
+GROUP BY staff.first_name , staff.last_name
+ORDER BY order_count DESC ;
